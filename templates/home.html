@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+{% block content %}
+        {% for post in locations_list %}
+            <h2>{{ post.name }}</h2>
+            <p>{{ post.description }}</p>
+            <p>{{ post.latitude }}</p>
+            <p>{{ post.longitude }}</p>
+        {% endfor %}
+{% endblock content %}
